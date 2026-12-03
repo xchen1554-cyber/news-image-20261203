@@ -28,3 +28,9 @@ https://make.fun/bounty/news-image-20261203
    submit the GitHub repo, and upload the AI agent transcripts.
 3. Deadline: 2026-12-05 08:00 CST (2026-12-05 00:00 UTC).
    At most 10 submissions a day, 20 in all; the last one counts.
+
+## Verification
+
+- Image: 1024x1024, 313 KB (320,232 bytes).
+- Determinism: main.py run twice to different output directories wrote byte-identical copies of entry.png.
+- SHA-256 of entry.png: 7f791398a6ebbccd515d92a8d4bef7335498d7479b3f07b0f08c4b2e33a4a5fb
